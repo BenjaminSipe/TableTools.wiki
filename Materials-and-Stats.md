@@ -168,4 +168,26 @@ Another faithful port, nothing changed or added.
 }
 ```
 
-The final tool, made from smithing a nether star onto obsidian tools with a smithing template, these tools have unmatched durability of 3000. But a mining speed matching iron and level and damage of diamond. A substantial upgrade over their counterpart and far and away the longest lasting material. 
+The final tool, made from smithing a nether star onto obsidian tools with a smithing template, these tools have unmatched durability of 3000. But a mining speed matching iron and level and damage of diamond. A substantial upgrade over their counterpart and far and away the longest lasting material.
+
+# Tool Handles
+The mod currently has 13 tool handles, none of which are the minecraft/stick.
+
+Most of these handles modify the durability, damage and/or mining speed of the tools made with them.
+
+Along with this, most tool handles are crafted with 2 wood planks of the corresponding wood type in a "shears" crafting pattern.
+
+The exceptions, Bamboo chutes ( the plant ) and bones, are used directly in the tool crafting recipe. ( for clarity, tool handles crafted with bamboo planks are named "bamboo" while those using the bamboo chute itself are called "green_bamboo").
+
+Oak and Cherry - No stat modification
+Birch and Acacia - mining speed +10%
+Spruce and Jungle - mining speed +20%
+Bamboo and Green Bamboo - damage +20%
+Dark oak and Mangrove - durability +20%
+Crimson and Warped - durability +10%, mining sped + 10%
+Bone - durability -10%, mining speed -20%, damage +40%
+
+These increases stack with enchantments. ( not thoroughly playtested, may need to be reduced across the board if they turn out too powerful ).
+
+
+
