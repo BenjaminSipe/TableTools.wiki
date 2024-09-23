@@ -185,7 +185,7 @@ Spruce and Jungle - mining speed +20%
 Bamboo and Green Bamboo - damage +20%
 Dark oak and Mangrove - durability +20%
 Crimson and Warped - durability +10%, mining sped + 10%
-Bone - durability -10%, mining speed -20%, damage +40%
+Bone - durability -20%, mining speed -20%, damage +40%
 
 These increases stack with enchantments. ( not thoroughly playtested, may need to be reduced across the board if they turn out too powerful ).
 
