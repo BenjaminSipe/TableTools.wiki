@@ -118,6 +118,9 @@ A new tool material made from either obsidian or crying obsidian, these tools ha
   "mining_level": "DIAMOND",
   "damage": 7
 }
+```
+
+Another classic, nothing added or changed (yet :).
 
 ## Echo shard
 ```
@@ -132,8 +135,6 @@ A new tool material made from either obsidian or crying obsidian, these tools ha
 The first smithing recipe. Echoing tools are made using a netherite smithing template ( subject to change ) on gemstone tools with an echo shard.
 
 Echoing tools are powerful digging tools with the same mining speed as gold. But much higher durability. They match mining tier and damage with diamond.
-
-```
 
 Another classic. Nothing changed or added.
 
