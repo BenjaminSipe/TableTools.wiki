@@ -1,9 +1,8 @@
-# Making your own datapack
 One of the most important features of this mod is the ability to add your own materials.
 To this end, you can currently make datapack-resource pack combinations and either add new resources to existing material lists
 ( think more wood or stone types ), or add in completely new materials with unique stats. 
 
-## Adding an ingredient
+# Adding an ingredient
 Below is the ingredient json for iron tools.
 ```
 {
@@ -92,7 +91,7 @@ if ( 10 < damage ) axes do 11 damage; ( unused at the moment ).
 
 I know that seems kindof convoluted, but it was simply done that way to match vanilla. ( don't believe me, go look! )
 
-## Adding a tool handle
+# Adding a tool handle
 
 As before here is an example of a warped wood tool handle:
 ```
