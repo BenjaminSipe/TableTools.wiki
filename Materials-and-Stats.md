@@ -1,7 +1,7 @@
 # Materials
 Minecraft has 6 materials in the base game. These are carried over as true to form as I could be bothered. Beyond that an additional 5 materials have been added ( hoping for many more in the future ). 
 
-## WOOD
+### Wood
 ```
 {
   "id": "btools:material/wood",
@@ -17,7 +17,7 @@ Acacia, Bamboo, Birch, Cherry, Crimson, Dark Oak, Jungle, Mangrove, Oak, Spruce,
 
 Tool stats match vanilla exactly.
 
-## Soft Metal
+### Soft Metal
 ```
 {
   "id" : "btools:material/soft_metal",
@@ -31,7 +31,7 @@ Renamed from gold, this material includes Gold and Copper tools.
 While this might be controversial, copper is a very soft metal that was used for it's low melting point, not its strength or durability.
 Statistics match vanilla.
 
-## Soft Stone
+### Soft Stone
 ```
 {
   "id" : "btools:material/soft_stone",
@@ -45,7 +45,7 @@ The first new category on the list, soft stone tools have the same mining speed 
 
 Currently soft stone crafting ingredients include Sandstone, Red sandstone, Calcite, Netherrack and Flint.
 
-## Stone
+### Stone
 ```
 {
   "id" : "btools:material/stone",
@@ -61,7 +61,7 @@ In vanilla stone tool ingredients include cobblestone, cobbled deepslate and bla
 
 Added to this list are andesite, basalt, diorite, endstone, granite and tuff. 
 
-## Gemstone
+### Gemstone
 ```
 {
   "id" : "btools:material/gemstone",
@@ -85,7 +85,7 @@ and the damage of iron tools.
 
 Overall a decent option for easily farmable ingredients.
 
-## Iron
+### Iron
 ```
 {
   "id" : "btools:material/iron",
@@ -97,7 +97,7 @@ Overall a decent option for easily farmable ingredients.
 ```
 Old faithful, nothing changed or added.
 
-## Obsidian
+### Obsidian
 ```
 {
   "id" : "btools:material/obsidian",
@@ -109,7 +109,7 @@ Old faithful, nothing changed or added.
 ```
 A new tool material made from either obsidian or crying obsidian, these tools have the damage of iron, the mining speed of stone, the mining level of diamond, and the durability of netherite. Making them a powerful work pick that is very useful in situations where durability is more important than mining speed.
 
-## Diamond
+### Diamond
 ```
 {
   "id" : "btools:material/diamond",
@@ -122,7 +122,7 @@ A new tool material made from either obsidian or crying obsidian, these tools ha
 
 Another classic, nothing added or changed (yet :).
 
-## Echo shard
+### Echo shard
 ```
 {
   "id" : "btools:material/echo_shard",
@@ -138,7 +138,7 @@ Echoing tools are powerful digging tools with the same mining speed as gold. But
 
 Another classic. Nothing changed or added.
 
-## Netherite
+### Netherite
 ```
 {
   "id" : "btools:material/netherite",
@@ -151,7 +151,7 @@ Another classic. Nothing changed or added.
 ```
 Another faithful port, nothing changed or added.
 
-## Nether Star
+### Nether Star
 ```
 {
   "id" : "btools:material/nether_star",
