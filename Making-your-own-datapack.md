@@ -69,22 +69,28 @@ In a datapack this json would go into a root/btools/material directory ( or any 
   "id" : "btools:material/stone",
   "durability": 131,
   "mining_speed": 4.0,
-  "mining_level": "STONE"
+  "mining_level": "STONE",
+  "damage": 5
 }
 ```
-Going through the entries, we have an id, durability, mining_speed, and mining_level.
+Going through the entries, we have an id, durability, mining_speed, mining_level, and damage.
 To make things simple mining levels currently are limited to:
 
 WOOD,STONE,IRON,DIAMOND, (and) NETHERITE.
 
 As gold is identical to wood, the redundancy removed.
 
-Note: there are no damage indicators here...
-For the time being, damage is not controlled by the material. 
-Instead, it is controlled by the tool type along with the mining_level, and mimics vanilla behavior.
+Damage refers to the amount damage done by the **sword**. Damage for a shovel is -1.5 for all tools, and damage of a pick is -2 for all tools.
+Axes damage calculation is a little messy, but it is simply because there is no clean way, but it looks like this:
 
-The vanilla implementation of damage was extremely convoluted, and as a result was moved to simply being based on tool tier.
-In the future this will be controlled by the material as well, once I come up with a suitable implementation for it. 
+```
+if ( damage < 5 ) axes do 7 damage;
+if ( 5 <= damage < 8 ) axes do 9 damage;
+if ( 8 <= damage < 10 ) axes do 10 damage;
+if ( 10 < damage ) axes do 11 damage; ( unused at the moment ).
+```
+
+I know that seems kindof convoluted, but it was simply done that way to match vanilla. ( don't believe me, go look! )
 
 ## Adding a tool handle
 
