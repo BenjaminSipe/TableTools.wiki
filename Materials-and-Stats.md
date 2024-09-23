@@ -1,6 +1,8 @@
 # Materials
 Minecraft has 6 materials in the base game. These are carried over as true to form as I could be bothered. Beyond that an additional 5 materials have been added ( hoping for many more in the future ). 
 
+## Early game
+
 ### Wood
 ```
 {
@@ -60,6 +62,8 @@ Stats match vanilla ( there is a chance the attack speed of the axe is very slig
 In vanilla stone tool ingredients include cobblestone, cobbled deepslate and blackstone (did you know that?).
 
 Added to this list are andesite, basalt, diorite, endstone, granite and tuff. 
+
+## Midgame
 
 ### Gemstone
 ```
@@ -121,6 +125,8 @@ A new tool material made from either obsidian or crying obsidian, these tools ha
 ```
 
 Another classic, nothing added or changed (yet :).
+
+## Late Game
 
 ### Echo shard
 ```
