@@ -60,7 +60,7 @@ Also note, the base_material is a _material_, not an _ingredient_.
 As an example, if you wanted to make a "charcoal" tool by using a piece of charcoal onto a wooden tool,
 You would set the base material to "btools:material/wood", and that recipe would work with any wood tool.
 
-## Adding a material
+# Adding a material
 This is the material entry for stone tools.
 In a datapack this json would go into a root/btools/material directory ( or any nested directory within ).
 ```
