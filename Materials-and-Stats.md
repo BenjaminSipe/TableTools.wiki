@@ -1,174 +1,70 @@
 # Materials
-Minecraft has 6 materials in the base game. These are carried over as true to form as I could be bothered. Beyond that an additional 5 materials have been added ( hoping for many more in the future ). 
+Vanilla Minecraft has 6 materials to chose from. Wood and Stone tools have multiple blocks/items they can be crafted from, but retain the same statistics and appearance. 
 
-## Early game
+Table tools breaks these out into **"Materials"** and **"Ingredients"**. **Materials **control the actual stats of a tool ( i.e. damage, mining speed, mining level, durability ). **Ingredients **control the appearance of tools, the actual block/item used to obtain that tool, and if that tool must be crafted, smithed, or forged. 
+
+Another thing to note, is that all tools within a material share the same repair ingredients. So an acacia pickaxe may be repaired in an anvil ( if you so desire ) with acacia planks, or birch planks, or oak planks, as they are all from the same material (Wood).
+
+## Statistics: ( ordered by mining tier, then durability )
+|Name|Durability|Mining Speed|Damage|Mining Level|Note|
+|----|----------|------------|------|------------|----|
+|Soft Metal|32|12|4|WOOD|Generic name for gold and gold-like items|
+|Wood|59|2|4|WOOD| |
+|Soft Stone|78|4|5|STONE|Added for some soft stone-like items|
+|Stone|131|4|5|STONE| |
+|Gemstone|201|7|6|STONE|Tier 1 of :hocho: warrior tool set|
+|Iron|250|6|6|IRON| |
+|Slime Steel|550|10|6|IRON|Tier 1 of :bomb: consumable tool set|
+|Crying Steel|750|14|7|IRON|Tier 2 of :bomb: consumable tool set|
+|Ender Steel|1042|16|7|IRON|Tier 3 of :bomb: consumable tool set|
+|Echo Shard|670|8|9|DIAMOND|Tier 2 of :hocho: warrior tool set|
+|Diamond|1561|8|7|DIAMOND|Tier 1 of :gem: minecrafter tool set|
+|Heart of Undying|1096|9|11|DIAMOND|Tier 3 of :hocho: warrior tool set|
+|Blaze Steel|1561|20|8|DIAMOND|Tier 4 of :bomb: consumable tool set|
+|Obsidian|2031|6|6|DIAMOND|Tier 1 of :hammer: unbreakable tool set|
+|Jeweled Obsidian|3062|7|7|DIAMOND|Tier 2 of :hammer: unbreakable tool set|
+|Nether Star|1596|10|13|NETHERITE|Tier 4 of :hocho: warrior tool set|
+|Netherite|2031|9|8|NETHERITE|Tier 2 of :gem: minecrafter tool set|
+|Reinforced Netherite|4596|9|8|NETHERITE|Tier 3 of :hammer: unbreakable tool set|
+|Red Soul Shard|8032|9|8|NETHERITE|Tier 4 of :hammer: unbreakable tool set|
+|Endirium|2556|10|9|ENDIRIUM|Tier 3 of :gem: minecrafter tool set|
+|Paladus|3131|11|10|PALADUS|Tier 4 of :gem: minecrafter tool set|
+
+# Ingredients
+As mentioned above, vanilla minecraft has a somewhat unrealized version of this with wood and stone tools. You can craft a stone tools out of cobblestone, deepslate, and blackstone. Likewise, all wood planks can be crafted into wood tools with identical stats. 
+
+In Table Tools, this system is expanded to many more materials.
+Below I will list ( in an order that makes sense to me ) ingredients, usage, and the materials they represent.
+
+## Crafted
 
 ### Wood
-```
-{
-  "id": "btools:material/wood",
-  "durability": 59,
-  "mining_speed": 2.0,
-  "mining_level": "WOOD",
-  "damage": 4
-}
-```
-All eleven wood types fall under this category: ( alphabetically )
-
-Acacia, Bamboo, Birch, Cherry, Crimson, Dark Oak, Jungle, Mangrove, Oak, Spruce, and Warped. 
-
-Tool stats match vanilla exactly.
-
-### Soft Metal
-```
-{
-  "id" : "btools:material/soft_metal",
-  "durability": 32,
-  "mining_speed": 12.0,
-  "mining_level": "WOOD",
-  "damage": 4
-}
-```
-Renamed from gold, this material includes Gold and Copper tools.
-While this might be controversial, copper is a very soft metal that was used for it's low melting point, not its strength or durability.
-Statistics match vanilla.
-
-### Soft Stone
-```
-{
-  "id" : "btools:material/soft_stone",
-  "durability": 78,
-  "mining_speed": 4.0,
-  "mining_level": "STONE",
-  "damage": 5
-}
-```
-The first new category on the list, soft stone tools have the same mining speed and attack damage as stone with lower durability. 
-
-Currently soft stone crafting ingredients include Sandstone, Red sandstone, Calcite, Netherrack and Flint.
+Wood encompasses all the standard wooden planks we are use to. For completeness I will list them:
+Acacia, Bamboo, Birch, Cherry, Crimson, Dark Oak, Jungle, Mangrove, Oak, Spruce, and Warped.
+These tools are crafted in a crafting table.
 
 ### Stone
-```
-{
-  "id" : "btools:material/stone",
-  "durability": 131,
-  "mining_speed": 4.0,
-  "mining_level": "STONE",
-  "damage": 5
-}
-```
-Stats match vanilla ( there is a chance the attack speed of the axe is very slightly different for ease of implementation ).
+Stone encompases a wide variety of different blocks that you normally wouldn't be able to craft tools with. Here is a full list:
+Cobblestone, Cobbled Deepslate, Blackstone, Andesite, Diorite, Granite, Tuff, Basalt and Endstone.
+Tools made from any of these will have the same attributes as a classic vanilla stone tool.
 
-In vanilla stone tool ingredients include cobblestone, cobbled deepslate and blackstone (did you know that?).
+### Soft Stone
+Soft stone tools are those made from stone-like materials, though have less durability due to their softer nature. Soft stone ingrediedients are:
+Sandstone, Red Sandstone, Netherrack, Calcite and Flint
 
-Added to this list are andesite, basalt, diorite, endstone, granite and tuff. 
+### Soft Metal
+Soft metal is another name for gold, however copper has been included as well. While this may be a controversial choice, I believe copper is not very durrable element, and fits much better alongside gold, than anywhere else you might put it. 
+Hence, soft metal ingredients are Copper and Gold.
 
-## Midgame
+### Iron and Diamond
+You know these two, just grouped together for simplicity.
 
 ### Gemstone
-```
-{
-  "id" : "btools:material/gemstone",
-  "durability": 201,
-  "mining_speed": 9.0,
-  "mining_level": "STONE",
-  "damage": 6
-}
-```
-The next new tool type, this one takes components from other resources and combines them.
+Gemstone tools may be crafted from Amethyst crystals, emeralds, or nether quarts. As these ingredients are all easily aquired en-mass, the tool created from them is fairly weak as a balancing measure. 
 
-Quartz, Emerald, and Amethyst are all ingredients used to make gemstone tools. 
+### ( UNFINISHED )
 
-They have 201 durability (iron is 250),
 
-The mining speed of netherite tools,
-
-The mining level of stone tools, 
-
-and the damage of iron tools.
-
-Overall a decent option for easily farmable ingredients.
-
-### Iron
-```
-{
-  "id" : "btools:material/iron",
-  "durability": 250,
-  "mining_speed": 6.0,
-  "mining_level": "IRON",
-  "damage": 6
-}
-```
-Old faithful, nothing changed or added.
-
-### Obsidian
-```
-{
-  "id" : "btools:material/obsidian",
-  "durability": 2031,
-  "mining_speed": 4.0,
-  "mining_level": "DIAMOND",
-  "damage": 6
-}
-```
-A new tool material made from either obsidian or crying obsidian, these tools have the damage of iron, the mining speed of stone, the mining level of diamond, and the durability of netherite. Making them a powerful work pick that is very useful in situations where durability is more important than mining speed.
-
-### Diamond
-```
-{
-  "id" : "btools:material/diamond",
-  "durability": 1561,
-  "mining_speed": 8.0,
-  "mining_level": "DIAMOND",
-  "damage": 7
-}
-```
-
-Another classic, nothing added or changed (yet :).
-
-## Late Game
-
-### Echo shard
-```
-{
-  "id" : "btools:material/echo_shard",
-  "durability": 1061,
-  "mining_speed": 12.0,
-  "mining_level": "DIAMOND",
-  "damage": 7
-}
-```
-The first smithing recipe. Echoing tools are made using a netherite smithing template ( subject to change ) on gemstone tools with an echo shard.
-
-Echoing tools are powerful digging tools with the same mining speed as gold. But much higher durability. They match mining tier and damage with diamond.
-
-Another classic. Nothing changed or added.
-
-### Netherite
-```
-{
-  "id" : "btools:material/netherite",
-  "durability": 2031,
-  "mining_speed": 9.0,
-  "mining_level": "NETHERITE",
-  "fire_resistant": true,
-  "damage": 8
-}
-```
-Another faithful port, nothing changed or added.
-
-### Nether Star
-```
-{
-  "id" : "btools:material/nether_star",
-  "durability": 3006,
-  "mining_speed": 6.0,
-  "mining_level": "DIAMOND",
-  "damage": 7
-}
-```
-
-The final tool, made from smithing a nether star onto obsidian tools with a smithing template, these tools have unmatched durability of 3000. But a mining speed matching iron and level and damage of diamond. A substantial upgrade over their counterpart and far and away the longest lasting material.
 
 # Tool Handles
 The mod currently has 13 tool handles, none of which are the minecraft/stick.
