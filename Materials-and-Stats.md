@@ -1,7 +1,7 @@
 # Materials
 Vanilla Minecraft has 6 materials to chose from. Wood and Stone tools have multiple blocks/items they can be crafted from, but retain the same statistics and appearance. 
 
-Table tools breaks these out into **"Materials"** and **"Ingredients"**. **Materials **control the actual stats of a tool ( i.e. damage, mining speed, mining level, durability ). **Ingredients **control the appearance of tools, the actual block/item used to obtain that tool, and if that tool must be crafted, smithed, or forged. 
+Table tools breaks these out into **"Materials"** and **"Ingredients"**. **Materials** control the actual stats of a tool ( i.e. damage, mining speed, mining level, durability ). **Ingredients **control the appearance of tools, the actual block/item used to obtain that tool, and if that tool must be crafted, smithed, or forged. 
 
 Another thing to note, is that all tools within a material share the same repair ingredients. So an acacia pickaxe may be repaired in an anvil ( if you so desire ) with acacia planks, or birch planks, or oak planks, as they are all from the same material (Wood).
 
