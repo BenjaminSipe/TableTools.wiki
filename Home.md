@@ -1,4 +1,4 @@
-# Welcome to the BetterTools wiki!
+# Welcome to the Table Tools wiki!
 
 This wiki ( will ) contain everything you need to know about Better Tools.
 
